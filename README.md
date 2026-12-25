@@ -1,8 +1,8 @@
-# Flutter: From Cross-Platform Concepts to Development Workflow
+#Interactive website : From Cross-Platform Concepts to Development Workflow
 
-دليل تفاعلي بالعامية المصرية لأول 7 فصول من كتاب *Beginning App Development with Flutter*، تأليف Rap Payne (Apress, 2019).
+موقع تفاعلي عملته بنفسى بالعامية المصرية لأول 7 فصول من كتاب *Beginning App Development with Flutter*، تأليف Rap Payne (Apress, 2019).
 
-الموقع كله ملف واحد: `index.html`. افتحه في أي متصفح، وبيشتغل من غير إنترنت. تقدمك بيتحفظ في المتصفح بتاعك بس.
+الموقع كله ملف واحد: `index.html`. افتحه في أي browser، وبيشتغل من غير إنترنت. تقدمك بيتحفظ في المتصفح بتاعك بس.
 
 لتشغيله ادخل على اللينك : https://programmeramr.github.io/flutter-guide/#c1-problem
 
